@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T00:34:29.717889+00:00",
+    "generated_at": "2027-01-01T14:03:26.559870+00:00",
     "source_url": "https://sisuva.admin.virginia.edu/psc/ihprd/UVSS/SA/s/WEBLIB_HCX_CM.H_CLASS_SEARCH.FieldFormula.IScript_Main",
     "institution": "University of Virginia",
-    "term": "1268",
-    "term_descr": "2026 Fall",
+    "term": "1272",
+    "term_descr": "2027 Spring",
     "career": "",
     "school_count": 15,
     "major_count": 341,
-    "department_count": 84,
-    "subject_count": 207,
+    "department_count": 85,
+    "subject_count": 205,
     "majors_source": "audit_requirements.csv"
   },
   "schools": [
@@ -378,6 +378,11 @@
     {
       "code": "MATH",
       "name": "Mathematics",
+      "institution": "University of Virginia"
+    },
+    {
+      "code": "MCDG",
+      "name": "McIntire Darden Grad Business",
       "institution": "University of Virginia"
     },
     {
@@ -859,50 +864,50 @@
       "code": "BUSADM-MBA",
       "name": "Business Administration (FMBA)",
       "displayName": "Business Administration (FMBA)",
-      "schoolCode": "GBUS",
-      "schoolName": "Darden Grad School of Business"
+      "schoolCode": "MCDG",
+      "schoolName": "McIntire Darden Grad Business"
     },
     {
       "code": "BUSADM-PHD",
       "name": "Business Administration (PhD)",
       "displayName": "Business Administration (PhD)",
-      "schoolCode": "GBUS",
-      "schoolName": "Darden Grad School of Business"
+      "schoolCode": "MCDG",
+      "schoolName": "McIntire Darden Grad Business"
     },
     {
       "code": "BSADPT-MBA",
       "name": "Business Administration (PMBA)",
       "displayName": "Business Administration (PMBA)",
-      "schoolCode": "GBUS",
-      "schoolName": "Darden Grad School of Business"
+      "schoolCode": "MCDG",
+      "schoolName": "McIntire Darden Grad Business"
     },
     {
       "code": "BUSADMNV-E",
       "name": "Business Administration for Executives (EMBA)",
       "displayName": "Business Administration for Executives (EMBA)",
-      "schoolCode": "GBUS",
-      "schoolName": "Darden Grad School of Business"
+      "schoolCode": "MCDG",
+      "schoolName": "McIntire Darden Grad Business"
     },
     {
       "code": "BUSADMNV-G",
       "name": "Business Administration for Executives Global (GEMBA)",
       "displayName": "Business Administration for Executives Global (GEMBA)",
-      "schoolCode": "GBUS",
-      "schoolName": "Darden Grad School of Business"
+      "schoolCode": "MCDG",
+      "schoolName": "McIntire Darden Grad Business"
     },
     {
       "code": "BUSANA-MS",
       "name": "Business Analytics (MS)",
       "displayName": "Business Analytics (MS)",
-      "schoolCode": "GBUS",
-      "schoolName": "Darden Grad School of Business"
+      "schoolCode": "MCDG",
+      "schoolName": "McIntire Darden Grad Business"
     },
     {
       "code": "BUSNANA-MS",
       "name": "Business Analytics (MS)",
       "displayName": "Business Analytics (MS)",
-      "schoolCode": "GBUS",
-      "schoolName": "Darden Grad School of Business"
+      "schoolCode": "MCDG",
+      "schoolName": "McIntire Darden Grad Business"
     },
     {
       "code": "CELL-PHD",
@@ -3062,22 +3067,6 @@
       ]
     },
     {
-      "subject": "ARAD",
-      "label": "ARAD - Arts Administration",
-      "schoolCodes": [
-        "CGAS"
-      ],
-      "schoolNames": [
-        "College & Graduate Arts & Sci"
-      ],
-      "majorCodes": [
-        "ART"
-      ],
-      "majorNames": [
-        "Art"
-      ]
-    },
-    {
       "subject": "ARAH",
       "label": "ARAH - History of Art & Architecture",
       "schoolCodes": [
@@ -3155,6 +3144,22 @@
       ],
       "majorNames": [
         "Art"
+      ]
+    },
+    {
+      "subject": "ARTR",
+      "label": "ARTR - Arabic in Translation",
+      "schoolCodes": [
+        "CGAS"
+      ],
+      "schoolNames": [
+        "College & Graduate Arts & Sci"
+      ],
+      "majorCodes": [
+        "MESA"
+      ],
+      "majorNames": [
+        "Middle Eastern & South Asian"
       ]
     },
     {
@@ -3411,6 +3416,22 @@
       ],
       "majorNames": [
         "East Asian Lang, Lit & Culture"
+      ]
+    },
+    {
+      "subject": "CHRK",
+      "label": "CHRK - Cherokee Language and Culture",
+      "schoolCodes": [
+        "CGAS"
+      ],
+      "schoolNames": [
+        "College & Graduate Arts & Sci"
+      ],
+      "majorCodes": [
+        "ANTH"
+      ],
+      "majorNames": [
+        "Anthropology"
       ]
     },
     {
@@ -3766,22 +3787,6 @@
       ]
     },
     {
-      "subject": "ELA",
-      "label": "ELA - Engaging the Liberal Arts",
-      "schoolCodes": [
-        "CGAS"
-      ],
-      "schoolNames": [
-        "College & Graduate Arts & Sci"
-      ],
-      "majorCodes": [
-        "CGAS"
-      ],
-      "majorNames": [
-        "College & Graduate Arts & Sci"
-      ]
-    },
-    {
       "subject": "ENCW",
       "label": "ENCW - Creative Writing",
       "schoolCodes": [
@@ -4022,6 +4027,22 @@
       ]
     },
     {
+      "subject": "FRTR",
+      "label": "FRTR - French in Translation",
+      "schoolCodes": [
+        "CGAS"
+      ],
+      "schoolNames": [
+        "College & Graduate Arts & Sci"
+      ],
+      "majorCodes": [
+        "FREN"
+      ],
+      "majorNames": [
+        "French"
+      ]
+    },
+    {
       "subject": "GBAC",
       "label": "GBAC - Grad Business Analytics Comm.",
       "schoolCodes": [
@@ -4031,10 +4052,12 @@
         "McIntire Darden Grad Business"
       ],
       "majorCodes": [
-        "COMMD"
+        "COMMD",
+        "MCDG"
       ],
       "majorNames": [
-        "Dean of Commerce"
+        "Dean of Commerce",
+        "McIntire Darden Grad Business"
       ]
     },
     {
@@ -4150,22 +4173,6 @@
       ]
     },
     {
-      "subject": "GHSS",
-      "label": "GHSS - Grad Humanities & Social Sci",
-      "schoolCodes": [
-        "CGAS"
-      ],
-      "schoolNames": [
-        "College & Graduate Arts & Sci"
-      ],
-      "majorCodes": [
-        "CGASD"
-      ],
-      "majorNames": [
-        "Dean of Arts & Sciences"
-      ]
-    },
-    {
       "subject": "GNUR",
       "label": "GNUR - Graduate Nursing",
       "schoolCodes": [
@@ -4195,22 +4202,6 @@
       ],
       "majorNames": [
         "Classics"
-      ]
-    },
-    {
-      "subject": "GSAS",
-      "label": "GSAS - Graduate Arts & Sciences",
-      "schoolCodes": [
-        "CGAS"
-      ],
-      "schoolNames": [
-        "College & Graduate Arts & Sci"
-      ],
-      "majorCodes": [
-        "CGASD"
-      ],
-      "majorNames": [
-        "Dean of Arts & Sciences"
       ]
     },
     {
@@ -4614,40 +4605,8 @@
       ]
     },
     {
-      "subject": "ISWG",
-      "label": "ISWG - Wise/General Elective",
-      "schoolCodes": [
-        "SCPS"
-      ],
-      "schoolNames": [
-        "Continuing & Prof Studies"
-      ],
-      "majorCodes": [
-        "IDST"
-      ],
-      "majorNames": [
-        "Interdisciplinary Studies"
-      ]
-    },
-    {
       "subject": "ISWM",
       "label": "ISWM - Wise/Math",
-      "schoolCodes": [
-        "SCPS"
-      ],
-      "schoolNames": [
-        "Continuing & Prof Studies"
-      ],
-      "majorCodes": [
-        "IDST"
-      ],
-      "majorNames": [
-        "Interdisciplinary Studies"
-      ]
-    },
-    {
-      "subject": "ISWN",
-      "label": "ISWN - Wise/Natural Sciences",
       "schoolCodes": [
         "SCPS"
       ],
@@ -5254,6 +5213,22 @@
       ]
     },
     {
+      "subject": "NCBM",
+      "label": "NCBM - NC-Business & Management",
+      "schoolCodes": [
+        "SCPS"
+      ],
+      "schoolNames": [
+        "Continuing & Prof Studies"
+      ],
+      "majorCodes": [
+        "SCPSD"
+      ],
+      "majorNames": [
+        "Dean of Continuing & Prof Stds"
+      ]
+    },
+    {
       "subject": "NCPR",
       "label": "NCPR - NC-Professional Review",
       "schoolCodes": [
@@ -5596,22 +5571,6 @@
       ]
     },
     {
-      "subject": "PMCC",
-      "label": "PMCC - Premod Cultures & Communities",
-      "schoolCodes": [
-        "CGAS"
-      ],
-      "schoolNames": [
-        "College & Graduate Arts & Sci"
-      ],
-      "majorCodes": [
-        "CGASD"
-      ],
-      "majorNames": [
-        "Dean of Arts & Sciences"
-      ]
-    },
-    {
       "subject": "POL",
       "label": "POL - Polish",
       "schoolCodes": [
@@ -5673,6 +5632,22 @@
       ],
       "majorNames": [
         "Philosophy"
+      ]
+    },
+    {
+      "subject": "PSCM",
+      "label": "PSCM - PS-Change Management",
+      "schoolCodes": [
+        "SCPS"
+      ],
+      "schoolNames": [
+        "Continuing & Prof Studies"
+      ],
+      "majorCodes": [
+        "SCPSD"
+      ],
+      "majorNames": [
+        "Dean of Continuing & Prof Stds"
       ]
     },
     {
@@ -5785,22 +5760,6 @@
       ],
       "majorNames": [
         "Psychology"
-      ]
-    },
-    {
-      "subject": "QUEC",
-      "label": "QUEC - Quechua",
-      "schoolCodes": [
-        "CGAS"
-      ],
-      "schoolNames": [
-        "College & Graduate Arts & Sci"
-      ],
-      "majorCodes": [
-        "SPAN"
-      ],
-      "majorNames": [
-        "Spanish, Italian & Portuguese"
       ]
     },
     {
@@ -5996,8 +5955,8 @@
       ]
     },
     {
-      "subject": "SAST",
-      "label": "SAST - South Asian Studies",
+      "subject": "SATR",
+      "label": "SATR - South Asian Lit in Trans",
       "schoolCodes": [
         "CGAS"
       ],
@@ -6078,6 +6037,22 @@
     {
       "subject": "SPAN",
       "label": "SPAN - Spanish",
+      "schoolCodes": [
+        "CGAS"
+      ],
+      "schoolNames": [
+        "College & Graduate Arts & Sci"
+      ],
+      "majorCodes": [
+        "SPAN"
+      ],
+      "majorNames": [
+        "Spanish, Italian & Portuguese"
+      ]
+    },
+    {
+      "subject": "SPTR",
+      "label": "SPTR - Spanish in Translation",
       "schoolCodes": [
         "CGAS"
       ],
